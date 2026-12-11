@@ -205,3 +205,12 @@ https://notusaauth.univision.com/api/v3/akamai-auth/token-auth?url=https://chann
 
 #EXTINF:-1 tvg-id="MariaVision.mx" tvg-name="Maria Vision" tvg-logo="https://i.imgur.com/GylOPxE.png" group-title="Religiosos",María Visión
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
+
+#EXTINF:-1 tvg-id="TUDN.ni" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Deportes",TUDN [Opc.1]
+http://181.119.177.253:8000/play/a0ds/index.m3u8
+
+#EXTINF:-1 tvg-id="TUDN.ni" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Deportes",TUDN [Opc.2]
+http://179.60.224.196:8000/play/a0f4/index.m3u8
+
+#EXTINF:-1 tvg-id="TUDN.ni" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Deportes",TUDN [Opc.3]
+http://186.33.1.71:8000/play/a0bx/index.m3u8
