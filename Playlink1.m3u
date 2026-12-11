@@ -979,3 +979,314 @@ http://109.127.93.226:50107/play/a019
 
 #EXTINF:-1 tvg-logo="" group-title="Cine / Películas Premium",Canal Holliwood BR HD
 http://144.64.90.239:8003/play/a00q/index.m3u8
+
+
+
+
+
+
+#EXTINF:-1 tvg-id="Univision.hn" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD [Opc.1]
+http://186.148.196.100:8000/play/a01p
+
+#EXTINF:-1 tvg-id="Univision.hn" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD [Opc.2]
+http://190.61.101.11:7050/play/a05k/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="Univision.hn" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD [Opc.3]
+http://190.60.48.150:8000/play/univision/index.m3u8
+
+#EXTINF:-1 tvg-id="Telemundo.sv" tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Entretenimiento Premium", Telemundo (Internacional) HD  [Opc.1]
+http://181.119.177.253:8000/play/a0dh/index.m3u8
+
+#EXTINF:-1 tvg-id="Telemundo.sv" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo (Internacional) SD  [Opc.2]
+http://181.224.255.210:8001/play/a0ot/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="Telemundo.sv" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo (Internacional) SD [Opc.3]
+http://205.235.6.29:8000/play/a106/index.m3u8?hls
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo USA
+http://45.5.117.188:8000/play/a077/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo USA [Opc.2]
+http://45.5.117.187:8000/play/a077/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo USA [Opc.3]
+http://167.249.23.102:8000/play/a0ik/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo USA [Opc.4]
+http://167.249.23.67:8000/play/a04l/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo USA [Opc.5]
+http://181.119.233.211:8000/play/a032
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Miami
+http://190.83.119.141:8000/play/a06i/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Miami [Opc.2]
+http://190.97.183.101:8028/play/a16n/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Miami [Opc.3]
+http://45.192.3.47:8000/play/a0hp/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Miami [Opc.4]
+http://45.5.118.136:8888/play/a015/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Miami [Opc.5]
+http://168.228.44.241:9997/play/a07c/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Entretenimiento Premium",Telemundo Acción
+https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Entretenimiento Premium",Telemundo Romance
+https://xumo-drct-ch836-57aiq.fast.nbcuni.com/live/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Entretenimiento Premium",Telemundo Puerto Rico
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tpZCM4Ly/Azteca-Internacional2024.png" group-title="Entretenimiento Premium",Azteca Internacional HD
+https://amg00658-amg00658c54-canelatv-international-5364.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-mundotvaztecaappta-canelatvinternational/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tpZCM4Ly/Azteca-Internacional2024.png" group-title="Entretenimiento Premium",Azteca Internacional HD [Opc.2]
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tpZCM4Ly/Azteca-Internacional2024.png" group-title="Entretenimiento Premium",Azteca Internacional HD [Opc.3]
+http://190.61.101.11:7050/play/a076/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="AztecaUno.mx" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="Entretenimiento Premium",Azteca UNO SD 
+http://38.59.135.250:8001/play/a0cc/index.m3u8
+
+#EXTINF:-1 tvg-id="AztecaUno.mx" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="Entretenimiento Premium",Azteca UNO SD  [Opc.2]
+http://38.65.174.245:8000/play/a0cc/index.m3u8
+
+#EXTINF:-1 tvg-id="AztecaUno.mx" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="Entretenimiento Premium",Azteca UNO HD  [Opc.2]
+http://187.245.231.227:8000/play/a0ux/index.m3u8
+
+#EXTINF:-1 tvg-id="AzCorazon.sv" tvg-logo="https://i.imgur.com/KIpSdQC.png" group-title="Entretenimiento Premium",Azcorazon HD
+http://186.148.175.138:8000/play/a056
+
+#EXTINF:-1 tvg-id="AzCorazon.sv" tvg-logo="https://i.imgur.com/KIpSdQC.png" group-title="Entretenimiento Premium",Azcorazon HD [Opc.2]
+http://181.119.177.253:8000/play/a01k/index.m3u8
+
+#EXTINF:-1 tvg-id="AzCorazon.sv" tvg-logo="https://i.imgur.com/KIpSdQC.png" group-title="Entretenimiento Premium",Azcorazon HD [Opc.3]
+http://181.225.190.242:8000/play/a008
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Entretenimiento Premium", RCN Mas + HD (Colombia)
+https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Entretenimiento Premium", RCN Nuestra Tele HD (Colombia)
+https://stream1.bitred.cl/nuestra-tele/index.m3u8
+
+#EXTINF:-1 tvg-id="CaracolInternacional.gt" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Entretenimiento Premium",Caracol Internacional SD  [Opc.1]
+http://190.61.101.11:7050/play/a060/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="CaracolInternacional.gt" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Entretenimiento Premium",Caracol Internacional SD  [Opc.2]
+http://186.33.1.71:8000/play/a05w/index.m3u8
+
+#EXTINF:-1 tvg-id="CaracolInternacional.gt" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Entretenimiento Premium",Caracol Internacional SD  [Opc.3]
+http://138.59.177.78:9999/play/a0a8/index.m3u8
+
+#EXTINF:-1 tvg-id="DHE.gt" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/nsttoEa.png",DHE HD (Opc.1)
+http://181.224.255.210:8001/play/a0nt/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="DHE.gt" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/nsttoEa.png",DHE HD (Opc.2)
+http://45.228.234.62:8000/play/a038/index.m3u8
+
+#EXTINF:-1 tvg-id="DHE.gt" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/nsttoEa.png",DHE HD (Opc.3)
+http://45.182.22.53:8000/play/a091/index.m3u8
+
+#EXTINF:-1 tvg-id="UniCable.mx" tvg-logo="https://i.imgur.com/MnH8XKh.png" group-title="Entretenimiento Premium",Unicable HD
+http://190.61.101.11:7050/play/a04j/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="UniCable.mx" tvg-logo="https://i.imgur.com/MnH8XKh.png" group-title="Entretenimiento Premium",Unicable HD [Opc.2]
+http://186.33.1.71:8000/play/a04x/index.m3u8
+
+#EXTINF:-1 tvg-id="UniCable.mx" tvg-logo="https://i.imgur.com/MnH8XKh.png" group-title="Entretenimiento Premium",Unicable HD [Opc.3]
+http://177.10.184.60:8002/play/a01o/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalClaro.sv" tvg-logo="https://i.imgur.com/Kgjfd3J.png" group-title="Entretenimiento Premium",Canal Claro HD
+http://190.61.101.11:7050/play/a04w/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="CanalClaro.sv" tvg-logo="https://i.imgur.com/Kgjfd3J.png" group-title="Entretenimiento Premium",Canal Claro HD [Opc.2]
+http://181.119.177.253:8000/play/a00v/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalClaro.sv" tvg-logo="https://i.imgur.com/Kgjfd3J.png" group-title="Entretenimiento Premium",Canal Claro SD [Opc.3]
+http://181.66.249.246:8000/play/a03m/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Wv7jSHmv/AMC-SERIES-1.png" group-title="Entretenimiento Premium",AMC Series SD [Opc.1]
+http://181.224.255.210:8001/play/a0qn/index.m3u8?hls
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Wv7jSHmv/AMC-SERIES-1.png" group-title="Entretenimiento Premium",AMC Series SD [Opc.2]
+http://186.148.196.100:8000/play/a02u
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Wv7jSHmv/AMC-SERIES-1.png" group-title="Entretenimiento Premium",AMC Series SD [Opc.3]
+http://45.186.254.75:8000/play/a08l/index.m3u8
+
+#EXTINF:-1 tvg-id="AMC.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Entretenimiento Premium",AMC HD
+http://181.224.255.210:8001/play/a0f7/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="AMC.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Entretenimiento Premium",AMC HD (Opc.2)
+http://152.231.29.139:8000/play/a0hb/index.m3u8
+
+#EXTINF:-1 tvg-id="AMC.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Entretenimiento Premium",AMC HD (Opc.3)
+http://186.148.182.83:8000/play/a0bn/index.m3u8
+
+#EXTINF:-1 tvg-id="AXN.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Entretenimiento Premium",AXN HD
+http://181.224.255.210:8001/play/a0m8/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="AXN.sv" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",AXN HD [Opc.2]
+http://181.119.215.61:8000/play/a0iy/index.m3u8
+
+#EXTINF:-1 tvg-id="AXN.sv" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",AXN HD [Opc.3]
+http://45.5.116.228:8000/play/a0iy/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",ATRES Series HD
+http://181.224.255.210:8001/play/a0rm/index.m3u8?hls
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",ATRES Series SD [Opc.2]
+http://45.130.161.15:8000/play/a00h/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",ATRES Series SD [Opc.3]
+http://190.60.60.114:8000/play/a04a/index.m3u8
+
+#EXTINF:-1 tvg-id="TVE.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/TVE.svg" group-title="Entretenimiento Premium",TVE SD [Opc.1]
+http://181.224.255.210:8001/play/a0q9/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="DistritoComedia.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="Entretenimiento Premium",Distrito Comedia SD (Opc.1)
+http://205.235.6.29:8000/play/a0z5/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="DistritoComedia.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="Entretenimiento Premium",Distrito Comedia HD (Opc.2)
+http://186.148.196.100:8000/play/a00c
+
+#EXTINF:-1 tvg-id="DistritoComedia.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="Entretenimiento Premium",Distrito Comedia HD (Opc.3)
+http://190.60.48.150:8000/play/distrito-comedia/index.m3u8
+
+#EXTINF:-1 tvg-id="ComedyCentral.ni" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central HD (Opc.1)
+http://205.235.6.29:8000/play/a0y7/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="ComedyCentral.ni" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central HD (Opc.2)
+http://181.224.255.210:8001/play/a0ew/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="ComedyCentral.ni" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central HD (Opc.3)
+http://186.148.196.100:8000/play/a02x
+
+#EXTINF:-1 tvg-id="ComedyCentral.ni" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central HD (Opc.4)
+http://190.108.83.69:8000/play/a02z/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/j98NY8Mr/starcolor.png" group-title="Entretenimiento Premium", TVE Star HD (1080p)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/j98NY8Mr/starcolor.png" group-title="Entretenimiento Premium", TVE Star HD (720p)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_720.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/j98NY8Mr/starcolor.png" group-title="Entretenimiento Premium", TVE Star HD (Auto)
+https://rtvelivestream.rtve.es/rtvesec/int/star_main_dvr.m3u8
+
+#EXTINF:-1 tvg-id="TLNovelas.sv" tvg-logo="https://i.imgur.com/8AKW7Uu.png" group-title="Entretenimiento Premium",tlnovelas HD [Opc.1]
+http://190.60.48.150:8000/play/tlnovelas/index.m3u8
+
+#EXTINF:-1 tvg-id="TLNovelas.sv" tvg-logo="https://i.imgur.com/8AKW7Uu.png" group-title="Entretenimiento Premium",tlnovelas SD [Opc.2]
+http://205.235.6.29:8000/play/a0wi/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="TLNovelas.sv" tvg-logo="https://i.imgur.com/8AKW7Uu.png" group-title="Entretenimiento Premium",tlnovelas SD [Opc.3]
+http://181.224.255.210:8001/play/a0qm/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="Pasiones.gt" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/VGnbWjO.png",Pasiones HD[Opc.1]
+http://181.224.255.210:8001/play/a0s0/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="Pasiones.gt" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/VGnbWjO.png",Pasiones HD[Opc.2]
+http://45.5.118.152:8000/play/a06d/index.m3u8
+
+#EXTINF:-1 tvg-id="Pasiones.gt" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/VGnbWjO.png",Pasiones HD[Opc.3]
+http://45.5.116.228:8000/play/a0kq/index.m3u8
+
+#EXTINF:-1 tvg-id="RCNNovelas.ni" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/9wxdWNQ.png",RCN Novelas SD
+http://190.61.101.11:7050/play/a07q/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="RCNNovelas.ni" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/9wxdWNQ.png",RCN Novelas SD [Opc.2]
+http://181.119.177.253:8000/play/a037/index.m3u8
+
+#EXTINF:-1 tvg-id="RCNNovelas.ni" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/9wxdWNQ.png",RCN Novelas SD [Opc.3]
+http://45.5.118.152:8000/play/a03d/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTNovelas.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Entretenimiento Premium",TNT Novelas HD [Opc.1]
+http://181.224.255.210:8001/play/a0lv/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="TNTNovelas.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Entretenimiento Premium",TNT Novelas HD [Opc.2]
+http://186.148.175.138:8000/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TNTNovelas.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Entretenimiento Premium",TNT Novelas SD [Opc.3]
+http://186.148.182.83:8000/play/a096/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTNovelas.ni" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",TNT Novelas SD [Opc.4]
+http://181.143.237.211:85/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 tvg-id="TNTSeries.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="Entretenimiento Premium",TNT Series HD
+http://45.130.161.15:8000/play/a032/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTSeries.sv" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png",TNT Series HD [Opc.2]
+http://181.224.255.210:8001/play/a0ls/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="TNTSeries.sv" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png",TNT Series SD [Opc.3]
+http://186.148.182.83:8000/play/a0bo/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCSeries.es" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="Entretenimiento Premium", BBC Series (España)
+https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EuropaEuropa.mx" tvg-logo="https://i.imgur.com/w5SOfyJ.png" group-title="Entretenimiento Premium",Europa Europa HD
+http://186.33.1.71:8000/play/a00u/index.m3u8
+
+#EXTINF:-1 tvg-id="EuropaEuropa.mx" tvg-logo="https://i.imgur.com/w5SOfyJ.png" group-title="Entretenimiento Premium",Europa Europa HD [Opc.2]
+http://181.119.177.253:8000/play/a0dj/index.m3u8
+
+#EXTINF:-1 tvg-id="EuropaEuropa.mx" tvg-logo="https://i.imgur.com/w5SOfyJ.png" group-title="Entretenimiento Premium",Europa Europa HD [Opc.3]
+http://45.228.234.62:8000/play/a036/index.m3u8
+
+#EXTINF:-1 tvg-id="Eurochannel.ni" tvg-logo="https://i.imgur.com/yXAtmI6.png" group-title="Entretenimiento Premium",Euro Channel SD [Opc.1]
+http://181.119.177.253:8000/play/a038/index.m3u8
+
+#EXTINF:-1 tvg-id="Eurochannel.ni" tvg-logo="https://i.imgur.com/yXAtmI6.png" group-title="Entretenimiento Premium",Euro Channel SD [Opc.2]
+http://45.5.117.188:8000/play/a032/index.m3u8
+
+#EXTINF:-1 tvg-id="Eurochannel.ni" tvg-logo="https://i.imgur.com/yXAtmI6.png" group-title="Entretenimiento Premium",Euro Channel SD [Opc.3]
+http://45.5.117.187:8000/play/a032/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://carjocosa.space/studio/logo.png" group-title="Entretenimiento Premium",Estudio + TV HD
+https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-id="Lifetime.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Entretenimiento Premium", Lifetime SD
+http://45.5.116.228:8000/play/a06a/index.m3u8
+
+#EXTINF:-1 tvg-id="Lifetime.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Entretenimiento Premium", Lifetime SD [Opc.2]
+http://186.33.1.71:8000/play/a0gb/index.m3u8
+
+#EXTINF:-1 tvg-id="Lifetime.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Entretenimiento Premium", Lifetime SD [Opc.3]
+http://45.186.254.75:8000/play/a0h6/index.m3u8
+
+#EXTINF:-1 tvg-id="Citytv.gt" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Citytv_2009.svg/revision/latest?cb=20250922183431" group-title="Entretenimiento Premium", CityTV SD
+http://186.148.182.83:8000/play/a08e/index.m3u8
+
+#EXTINF:-1 tvg-id="Citytv.gt" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Citytv_2009.svg/revision/latest?cb=20250922183431" group-title="Entretenimiento Premium", CityTV SD [Opc.2]
+http://186.148.175.138:8000/play/a075
+
+#EXTINF:-1 tvg-id="Citytv.gt" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Citytv_2009.svg/revision/latest?cb=20250922183431" group-title="Entretenimiento Premium", CityTV SD [Opc.3]
+http://152.231.29.139:8000/play/a0fr/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rliwD3S.png" group-title="Entretenimiento Premium",Canal 9 SD (Nicaragua)
+http://179.60.224.196:8000/play/a0ge/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entretenimiento Premium",Canal 9 
+http://181.119.83.235:8000/play/C062/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entretenimiento Premium",Canal 9 [Opc.2]
+http://190.97.251.144:8000/play/a02g/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Entretenimiento Premium",Nueve 
+http://38.65.175.84:8000/play/a0ql/index.m3u8
+
+#EXTINF:-1 tvg-id="MTV.sv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsi-NGZhblCE0Ll0cwiUyR6XY5SadlILuEEOtxG3EVdg&s=10" group-title="Entretenimiento Premium",MTV HD
+http://201.240.104.137:8000/play/mtvm/index.m3u8
+
+#EXTINF:-1 tvg-id="MTV.sv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsi-NGZhblCE0Ll0cwiUyR6XY5SadlILuEEOtxG3EVdg&s=10" group-title="Entretenimiento Premium",MTV HD [Opc.2]
+http://181.79.87.130:8000/play/a0en/index.m3u8
+
+#EXTINF:-1 tvg-id="MTV.sv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsi-NGZhblCE0Ll0cwiUyR6XY5SadlILuEEOtxG3EVdg&s=10" group-title="Entretenimiento Premium",MTV HD [Opc.3]
+http://181.78.88.113:9800/play/a0gs/index.m3u8
