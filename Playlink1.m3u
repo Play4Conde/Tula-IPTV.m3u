@@ -2243,7 +2243,6 @@ https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ConcertChannel.sv" tvg-logo="https://images.pluto.tv/channels/6868152657543d1f8be4ece3/featuredImage_1751652185795.jpg" group-title="Música",Concert Channel (Internacional)
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992075
 
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qEk0QGa.png" group-title="Música", Conecta TV Regional (México)
 https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
 
@@ -2423,6 +2422,9 @@ https://tv.arkeo.cl:19360/8052/8052.m3u8
 
 #EXTINF:-1 tvg-logo="https://verbenafm.com/wp-content/uploads/2022/08/logoverbenatv-300x300.png" group-title="Música", Verbena TV [No 24/7] (España)
 https://streamtv2.elitecomunicacion.cloud:3144/live/verbenatvlive
+
+#EXTINF:-1 tvg-id="NOWRock.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/89/NOW_Rock_logo.png" group-title="Música",That's Rock
+https://lightning-now90s-samsungnz.amagi.tv/playlist720p.m3u8
 
 
 
