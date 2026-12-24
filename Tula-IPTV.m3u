@@ -7,7 +7,7 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 http://45.5.118.152:8000/play/a03i/index.m3u8
 
 #EXTINF:-1 tvg-id="ImagenTV.mx@SD" tvg-chno="6" group-title="Nacionales",IMAGEN TV
-https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13917&device_os=html5&livestream=1&custom_targeting=html5
 
 #EXTINF:-1 tvg-id="Azteca7.mx@SD" tvg-chno="7" group-title="Nacionales",AZTECA 7
 http://187.245.231.226:8000/play/a0uz/index.m3u8
