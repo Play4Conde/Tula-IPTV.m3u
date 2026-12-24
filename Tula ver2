@@ -1,0 +1,177 @@
+#EXTM3U
+#EXTINF:-1 group-title="Tula",ESTRELLAS
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+
+#EXTINF:-1 tvg-id="NPlusForo.mx" tvg-name="N+ Foro" group-title="Tula",N+ Foro
+https://notusaauth.univision.com/api/v3/akamai-auth/token-auth?url=https://channel02secure-notusa.akamaized.net/hls/live/2023914/event01/index_6.m3u8&redirect=true
+
+#EXTINF:-1 group-title="Tula",3 CANAL 5
+http://45.5.118.152:8000/play/a03i/index.m3u8
+
+#EXTINF:-1 tvg-id="Azteca7.mx@SD" tvg-chno="7" group-title="Tula",AZTECA 7
+http://187.245.231.226:8000/play/a0uz/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="Tula",Azteca UNO
+http://38.65.175.87:8000/play/a0cc/index.m3u8u?hls
+
+#EXTINF:-1 tvg-logo="" group-title="Tula",Nueve 
+http://38.65.175.84:8000/play/a0ql/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FHFgYTMW/Diseno-sin-titulo(7).png" group-title="Tula", Imagen TV Plus HD (Nacional)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13917&device_os=html5&livestream=1&custom_targeting=htm
+
+#EXTINF:-1 tvg-id="CanalOnce.mx" tvg-logo="https://i.imgur.com/K0351vF.png" group-title="Tula", Canal Once
+https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/.m3u8
+
+#EXTINF:-1 tvg-id="CanaldelCongreso451.mx@SD" tvg-chno="14" group-title="Tula",CANAL DEL CONGRESO
+https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
+
+#EXTINF:-1 tvg-id="JusticiaTV.mx" tvg-logo="https://i.imgur.com/zyAS1hk.png" group-title="Tula",10 JUSTICIA TV
+https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
+
+#EXTINF:-1 group-title="Tula",11 EDUCATV
+
+#EXTINF:-1 group-title="Tula",12 TVUNAM
+
+#EXTINF:-1 tvg-id="Canal22Nacional.mx@SD" group-title="Tula",Canal 22 Nacional (720p)
+https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TeleFormula.mx" tvg-logo="https://i.postimg.cc/dV7RRh0d/Diseno-sin-titulo(11).png" group-title="Tula", Telefórmula (Nacional)
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
+
+#EXTINF:-1 group-title="Tula",15 ESTRELLAS-2HRS.
+
+#EXTINF:-1 tvg-id="Milenio TV" tvg-logo="https://es.wikipedia.org/wiki/Archivo:Milenio_Television.png" group-title="Noticias",MILENIO TV
+https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
+
+#EXTINF:-1 tvg-id="CNNenEspanol.sv" group-title="Informativos" tvg-logo="https://download.logo.wine/logo/CNN/CNN-Logo.wine.png",CNN en Español (Internacional / América) [Opc.2]
+http://181.143.237.211:85/tsfile/live/1083_1.m3u8?key=txiptv&playlive=1&authid=0
+
+#EXTINF:-1 tvg-id="NationalGeographic.mx@SD" tvg-chno="51" group-title="Tula",NATIONAL GEOGRAPHIC
+http://138.121.15.230:9002/NAT-GEO/index.m3u8
+
+#EXTINF:-1 tvg-id="LoveNature.ca@SD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Documentales",Love Nature (1080p)
+https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+
+#EXTINF:-1 group-title="Tula",20 A+
+
+#EXTINF:-1 group-title="Tula",21 CARTOON
+
+#EXTINF:-1 group-title="Tula",22 DISCOVERY KIDS
+
+#EXTINF:-1 group-title="Tula",23 CARTOONITO
+
+#EXTINF:-1 group-title="Tula",24 BABYTV
+
+#EXTINF:-1 group-title="Tula",25 DISNEY
+
+#EXTINF:-1 group-title="Tula",26 BLUEY
+
+#EXTINF:-1 group-title="Tula",27 NICK JR
+
+#EXTINF:-1 group-title="Tula",28 TELEHIT
+
+#EXTINF:-1 group-title="Tula",29 TELERITMO
+
+#EXTINF:-1 group-title="Tula",30 BANDAMAX
+
+#EXTINF:-1 group-title="Tula",31 CONECTATV
+
+#EXTINF:-1 group-title="Tula",32 RITMOTOPLATINO
+
+#EXTINF:-1 group-title="Tula",33 ESPN
+
+#EXTINF:-1 group-title="Tula",34 ADRENALINA
+
+#EXTINF:-1 group-title="Tula",35 ITV DEPORTES
+
+#EXTINF:-1 group-title="Tula",36 TUDN
+
+#EXTINF:-1 group-title="Tula",37 BEIN SPORTS
+
+#EXTINF:-1 group-title="Tula",38 NACION DEPORTES
+
+#EXTINF:-1 group-title="Tula",39 MARIA VISION
+
+#EXTINF:-1 group-title="Tula",40 ENLACE
+
+#EXTINF:-1 group-title="Tula",41 ALCANCETV
+
+#EXTINF:-1 group-title="Tula",42 TU UNIVERSO
+
+#EXTINF:-1 group-title="Tula",43 SPACE
+
+#EXTINF:-1 group-title="Tula",44 TNT CINE
+
+#EXTINF:-1 group-title="Tula",45 UNIVERSAL CINEMA
+
+#EXTINF:-1 group-title="Tula",46 GOLDEN
+
+#EXTINF:-1 group-title="Tula",47 GOLDEN EDGE
+
+#EXTINF:-1 group-title="Tula",48 GOLDEN MPX
+
+#EXTINF:-1 group-title="Tula",49 DE PELICULA
+
+#EXTINF:-1 group-title="Tula",50 CINE LATINO
+
+#EXTINF:-1 group-title="Tula",51 SONY CINE
+
+#EXTINF:-1 group-title="Tula",52 STAR CHANNEL
+
+#EXTINF:-1 group-title="Tula",53 DE PELICULA PLUS
+
+#EXTINF:-1 group-title="Tula",54 CINEMAX
+
+#EXTINF:-1 group-title="Tula",55 AXN
+
+#EXTINF:-1 group-title="Tula",56 TELENOVELAS
+
+#EXTINF:-1 group-title="Tula",57 TNT SERIES
+
+#EXTINF:-1 group-title="Tula",58 ESTRELLA TV
+
+#EXTINF:-1 group-title="Tula",59 DISTRITO COMEDIA
+
+#EXTINF:-1 group-title="Tula",60 A&E
+
+#EXTINF:-1 group-title="Tula",61 E!
+
+#EXTINF:-1 group-title="Tula",62 A3
+
+#EXTINF:-1 group-title="Tula",63 A3 SERIES
+
+#EXTINF:-1 group-title="Tula",64 BITME
+
+#EXTINF:-1 group-title="Tula",65 EURO CHANNEL
+
+#EXTINF:-1 group-title="Tula",66 WARNER
+
+#EXTINF:-1 group-title="Tula",67 PASIONES
+
+#EXTINF:-1 group-title="Tula",68 SONYCHANNEL
+
+#EXTINF:-1 group-title="Tula",69 TLC
+
+#EXTINF:-1 group-title="Tula",70 KDRAMA
+
+#EXTINF:-1 group-title="Tula",71 CINE MEXICANO
+
+#EXTINF:-1 group-title="Tula",72 MULTIMEDIOS
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Tula",73 TELEMUNDO
+http://45.5.117.188:8000/play/a077/index.m3u8
+#EXTINF:-1 group-title="Tula",74 AZTECA CINE
+
+#EXTINF:-1 group-title="Tula",75 STUDIO UNIVERSAL
+
+#EXTINF:-1 group-title="Tula",76 AZ MUNDO
+
+#EXTINF:-1 group-title="Tula",77 UNIVISION
+
+#EXTINF:-1 group-title="Tula",78 DISCOVERY W
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Tula",79 TELEMUNDO
+http://45.5.117.187:8000/play/a077/index.m3u8
+
+#EXTINF:-1 group-title="Tula",80 LIFETIME
