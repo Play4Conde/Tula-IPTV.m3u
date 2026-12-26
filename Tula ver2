@@ -41,166 +41,190 @@ https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 
 #EXTINF:-1 group-title="Tula",15 ESTRELLAS-2HRS.
 
-#EXTINF:-1 tvg-id="Milenio TV" tvg-logo="https://es.wikipedia.org/wiki/Archivo:Milenio_Television.png" group-title="Noticias",MILENIO TV
+#EXTINF:-1 tvg-id="Milenio TV" tvg-logo="https://es.wikipedia.org/wiki/Archivo:Milenio_Television.png" group-title="Tula",MILENIO TV
 https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
 
-#EXTINF:-1 tvg-id="CNNenEspanol.sv" group-title="Informativos" tvg-logo="https://download.logo.wine/logo/CNN/CNN-Logo.wine.png",CNN en Español (Internacional / América) [Opc.2]
+#EXTINF:-1 tvg-id="CNNenEspanol.sv" group-title="Tula" tvg-logo="https://download.logo.wine/logo/CNN/CNN-Logo.wine.png",CNN en Español (Internacional / América)
 http://181.143.237.211:85/tsfile/live/1083_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 tvg-id="NationalGeographic.mx@SD" tvg-chno="51" group-title="Tula",NATIONAL GEOGRAPHIC
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
 
-#EXTINF:-1 tvg-id="LoveNature.ca@SD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Documentales",Love Nature (1080p)
+#EXTINF:-1 tvg-id="LoveNature.ca@SD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Tula",Love Nature (1080p)
 https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CartoonNetwork.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Infantiles",Cartoon Network SD
+#EXTINF:-1 tvg-id="CartoonNetwork.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Tula",Cartoon Network SD
 http://181.224.255.210:8001/play/a0py/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="DiscoveryKids.sv" tvg-logo="https://i.imgur.com/2JPtmZR.png" group-title="Infantiles",Discovery Kids HD
+#EXTINF:-1 tvg-id="DiscoveryKids.sv" tvg-logo="https://i.imgur.com/2JPtmZR.png" group-title="Tula",Discovery Kids HD
 http://186.148.184.22:8000/play/a0l3/index.m3u8
 
-#EXTINF:-1 tvg-id="Cartoonito.sv" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",Cartoonito SD (Opc.1)
+#EXTINF:-1 tvg-id="Cartoonito.sv" group-title="Tula" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",Cartoonito SD
 http://181.119.177.253:8000/play/a01e/index.m3u8
 
-#EXTINF:-1 tvg-id="BabyTV.ni" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Infantiles",Baby TV
+#EXTINF:-1 tvg-id="BabyTV.ni" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Tula",Baby TV
 http://181.224.255.210:8001/play/a0pz/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="DisneyChannel.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Infantiles",Disney Channel HD (Opc.2)
+#EXTINF:-1 tvg-id="DisneyChannel.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Tula",Disney Channel HD
 http://181.224.255.210:8001/play/a0oe/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="DisneyJr.pa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Infantiles",Disney Jr SD (Opc.1)
+#EXTINF:-1 tvg-id="DisneyJr.pa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Tula",Disney Jr SD
 http://181.224.255.210:8001/play/a0ny/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="NickJr.gt" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",Nick JR SD (Opc.2)
+#EXTINF:-1 tvg-id="NickJr.gt" group-title="Tula" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",Nick JR SD
 http://181.79.87.130:8000/play/a032/index.m3u8
 
 #EXTINF:-1 tvg-id="TelehitMusica.ni" group-title="Música" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgH1hFCbHZ3GrRK2MwXL5XojVv8lRc_0-hDG7FBHmIIXN3whsqpTnQR6c-KzLwh0GrO8K1HUJrTcVzoN4CVomct5GA7BCNc62AFoERueMKIC6QvHE9to7wUrcmVd5bYiYpIcdF4rfjdrJw/s360/telehit-musica-2020.png",Telehit Musica
 http://181.143.237.211:85/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
 
-#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2017/10/Teleritmo-en-vivo-Online-1.png" group-title="Música",Teleritmo (México)
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2017/10/Teleritmo-en-vivo-Online-1.png" group-title="Tula",Teleritmo (México)
 https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 
-#EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-chno="44" group-title="Musica",BANDAMAX
+#EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-chno="44" group-title="Tula",BANDAMAX
 https://streaming.onnethn.com/Bandamax/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/qEk0QGa.png" group-title="Música", Conecta TV Regional (México)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qEk0QGa.png" group-title="Tula", Conecta TV Regional (México)
 https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
 
-#EXTINF:-1 tvg-id="ESPN.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="ESPN",ESPN SD (Opc.2)
+#EXTINF:-1 tvg-id="ESPN.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Tula",ESPN SD
 http://181.119.177.253:8000/play/a0ck/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/PJ5vX5Fx/redbulltv.png" group-title="Deportes", Red Bull TV (ES) (Internacional)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PJ5vX5Fx/redbulltv.png" group-title="Tula", Red Bull TV (ES) (Internacional)
 https://73554b8d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kVXkn0W4/0-16x9-3.png" group-title="Deportes", ITV Deportes (Internacional)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kVXkn0W4/0-16x9-3.png" group-title="Tula", ITV Deportes (Internacional)
 https://amg01602-amg01602c3-canelatv-international-8324.playouts.now.amagi.tv/playlist/amg01602-themahqfrancefast-itvdeportes-canelatvinternational/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TUDN.ni" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Deportes",TUDN [Opc.1]
+#EXTINF:-1 tvg-id="TUDN.ni" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Tula",TUDN
 http://181.119.177.253:8000/play/a0ds/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/XJXyWhyH/bein-logo-af017869.png" group-title="Deportes", beIN Sports (ES)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/XJXyWhyH/bein-logo-af017869.png" group-title="Tula", beIN Sports (ES)
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 
-#EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/MPS2aN2-BeVSwg==/2af69a6e-29ec-4543-842a-50650368d973/CHgQeDoFMS4xLjlAAQ==" group-title="Deportes", Azteca Deportes Network 3 HD
+#EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/MPS2aN2-BeVSwg==/2af69a6e-29ec-4543-842a-50650368d973/CHgQeDoFMS4xLjlAAQ==" group-title="Tula", Azteca Deportes Network 3 HD
 https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MariaVision.mx" tvg-name="Maria Vision" tvg-logo="https://i.imgur.com/GylOPxE.png" group-title="Religiosos",María Visión
+#EXTINF:-1 tvg-id="MariaVision.mx" tvg-name="Maria Vision" tvg-logo="https://i.imgur.com/GylOPxE.png" group-title="Tula",María Visión
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
 
-#EXTINF:-1 tvg-id="Enlace.cr@SD" tvg-chno="78" group-title="Religiosos",ENLACE
+#EXTINF:-1 tvg-id="Enlace.cr@SD" tvg-chno="78" group-title="Tula",ENLACE
 http://45.5.117.57:8999/play/a01c/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/sjxVdPh.png" group-title="Religiosos",UMVirtual Montemorelos (México)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/sjxVdPh.png" group-title="Tula",UMVirtual Montemorelos (México)
 https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0ZHm9f6.png" group-title="Informativos",Canal CVI Cubavision (Cuba)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0ZHm9f6.png" group-title="Tula",Canal CVI Cubavision (Cuba)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://teveo.cu/live/video/AKDdWvMTYzfsfnNJ
 https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Space.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Cine / Películas Premium",Space HD 
+#EXTINF:-1 tvg-id="Space.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Tula",Space HD 
 http://45.228.234.62:8000/play/a06x/index.m3u8
 
-#EXTINF:-1 tvg-id="TNT.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Cine / Películas Premium",TNT HD
+#EXTINF:-1 tvg-id="TNT.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Tula",TNT HD
 http://181.78.73.153:8000/play/a0at/index.m3u8
 
-#EXTINF:-1 tvg-id="UniversalCinema.ni" tvg-logo="https://i.imgur.com/XxfET68.png" group-title="Cine / Películas Premium",Universal Cinema HD [Opc.2]
+#EXTINF:-1 tvg-id="UniversalCinema.ni" tvg-logo="https://i.imgur.com/XxfET68.png" group-title="Tula",Universal Cinema HD
 http://45.228.234.62:8000/play/a07c/index.m3u8
 
-#EXTINF:-1 tvg-id="Golden.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/NNd1lYl.png",Golden SD (Opc.2)
+#EXTINF:-1 tvg-id="Golden.sv" group-title="Tula" tvg-logo="https://i.imgur.com/NNd1lYl.png",Golden SD
 http://45.167.1.136:8000/play/a02r
 
-#EXTINF:-1 tvg-id="GoldenEdge.cr" tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Cine / Películas Premium",Golden EDGE HD (Opc.2)
+#EXTINF:-1 tvg-id="GoldenEdge.cr" tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Tula",Golden EDGE HD
 http://38.224.48.4:8000/play/a0s3/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JMa7jws.png" group-title="Cine / Películas Premium",Golden Premiere
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JMa7jws.png" group-title="Tula",Golden Premiere
 http://45.186.106.207:8000/play/a06v/index.m3u8
 
-#EXTINF:-1 tvg-id="DePelicula.sv" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Cine / Películas Premium",De Película SD 
+#EXTINF:-1 tvg-id="DePelicula.sv" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Tula",De Película SD 
 http://190.119.168.226:4000/play/a0dg/index.m3u8
 
-#EXTINF:-1 tvg-id="Cinelatino.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/2V0R0xT.png",Cine Latino SD (Opc.1)
+#EXTINF:-1 tvg-id="Cinelatino.sv" group-title="Tula" tvg-logo="https://i.imgur.com/2V0R0xT.png",Cine Latino SD
 http://45.186.106.207:8000/play/a02i/index.m3u8
 
-#EXTINF:-1 tvg-id="Sony.sv" group-title="Sony Channels" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",Sony HD (Opc.1)
+#EXTINF:-1 tvg-id="Sony.sv" group-title="Tula" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",Sony HD
 http://181.224.255.210:8001/play/a0oc/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="StarChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD 
+#EXTINF:-1 tvg-id="StarChannel.sv" group-title="Tula" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD 
 http://186.148.196.67:8800/play/a0gx
 
-#EXTINF:-1 group-title="Tula",53 DE PELICULA PLUS
+#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-chno="71" group-title="Tula",DE PELICULA plus
+http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 
-#EXTINF:-1 group-title="Tula",54 CINEMAX
+#EXTINF:-1 tvg-id="Cinemax.sv" group-title="Tula" tvg-logo="https://i.imgur.com/cZWoJWD.png",Cinemax SD
+http://200.59.191.177:8000/play/a0pk/index.m3u8?hls
 
-#EXTINF:-1 group-title="Tula",55 AXN
+#EXTINF:-1 tvg-id="AXN.sv" group-title="Tula" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",AXN HD
+http://181.119.215.61:8000/play/a0iy/index.m3u8
 
-#EXTINF:-1 group-title="Tula",56 TELENOVELAS
+#EXTINF:-1 tvg-id="TLNovelas.sv" tvg-logo="https://i.imgur.com/8AKW7Uu.png" group-title="Tula",tlnovelas SD
+http://205.235.6.29:8000/play/a0wi/index.m3u8?hls
 
-#EXTINF:-1 group-title="Tula",57 TNT SERIES
+#EXTINF:-1 tvg-id="TNTSeries.sv" group-title="Tula" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png",TNT Series SD
+http://186.148.182.83:8000/play/a0bo/index.m3u8
 
-#EXTINF:-1 group-title="Tula",58 ESTRELLA TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="Tula", Estrella TV HD (Nacional)
+https://estrellatv-oando.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 group-title="Tula",59 DISTRITO COMEDIA
+#EXTINF:-1 tvg-id="DistritoComedia.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="Tula",Distrito Comedia SD
+http://205.235.6.29:8000/play/a0z5/index.m3u8?hls
 
-#EXTINF:-1 group-title="Tula",60 A&E
+#EXTINF:-1 tvg-id="A&E.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Tula",A&E SD
+http://45.186.106.207:8000/play/a01n/index.m3u8
 
-#EXTINF:-1 group-title="Tula",61 E!
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Tula",E! Entertainment SD
+http://45.228.234.62:8000/play/a051/index.m3u8
 
-#EXTINF:-1 group-title="Tula",62 A3
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50qCnM5N/Atrescine-logo-svg.webp" group-title="Tula",A3Cine SD
+http://45.5.117.57:8200/play/a0hq/index.m3u8
 
-#EXTINF:-1 group-title="Tula",63 A3 SERIES
+#EXTINF:-1 group-title="Tula" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",ATRES Series SD
+http://190.60.60.114:8000/play/a04a/index.m3u8
 
-#EXTINF:-1 group-title="Tula",64 BITME
+#EXTINF:-1 tvg-id="BitMe.ni" tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Tula",Bitme HD (México)
+http://186.148.175.138:8000/play/a097
 
-#EXTINF:-1 group-title="Tula",65 EURO CHANNEL
+#EXTINF:-1 tvg-id="Eurochannel.ni" tvg-logo="https://i.imgur.com/yXAtmI6.png" group-title="Tula",Euro Channel SD
+http://181.119.177.253:8000/play/a038/index.m3u8
 
-#EXTINF:-1 group-title="Tula",66 WARNER
+#EXTINF:-1 tvg-id="WarnerChannel.sv" group-title="Tula" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",Warner Channel SD
+http://45.5.116.228:8000/play/a07j/index.m3u8
 
-#EXTINF:-1 group-title="Tula",67 PASIONES
+#EXTINF:-1 tvg-id="Pasiones.gt" group-title="Tula" tvg-logo="https://i.imgur.com/VGnbWjO.png",Pasiones HD
+http://181.224.255.210:8001/play/a0s0/index.m3u8?hls
 
-#EXTINF:-1 group-title="Tula",68 SONYCHANNEL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="Tula", Cine Sony HD
+http://200.60.124.25:8000/play/a0no/index.m3u8
 
-#EXTINF:-1 group-title="Tula",69 TLC
+#EXTINF:-1 tvg-id="TLC.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Tula",TLC
+http://186.148.196.100:8000/play/a00p
 
-#EXTINF:-1 group-title="Tula",70 KDRAMA
+#EXTINF:-1 group-title="Tula" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/18918110-1ab1-4aa8-9879-24473b095497.jpeg", K-Drama+ (Rakuten)
+https://ca7c8b78.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0tEcmFtYV9ITFM/manifest.m3u8
 
-#EXTINF:-1 group-title="Tula",71 CINE MEXICANO
+#EXTINF:-1 tvg-id="CineMexicano.gt" tvg-logo="https://i.imgur.com/qHtOVRO.png" group-title="Tula",CINE MEXICANO SD
+http://168.228.44.241:9997/play/a08d/index.m3u8
 
-#EXTINF:-1 group-title="Tula",72 MULTIMEDIOS
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="Tula", Multimedios Canal 6 HD (CDMX)
+https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Tula",73 TELEMUNDO
 http://45.5.117.188:8000/play/a077/index.m3u8
-#EXTINF:-1 group-title="Tula",74 AZTECA CINE
 
-#EXTINF:-1 group-title="Tula",75 STUDIO UNIVERSAL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/B5UN7C8.png" group-title="Tula",Azteca Cinema HD
+http://186.148.196.100:8000/play/a013
 
-#EXTINF:-1 group-title="Tula",76 AZ MUNDO
+#EXTINF:-1 tvg-id="StudioUniversal.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="Tula",Studio Universal SD
+http://200.59.191.177:8000/play/a0jo/index.m3u8?hls
 
-#EXTINF:-1 group-title="Tula",77 UNIVISION
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tpZCM4Ly/Azteca-Internacional2024.png" group-title="Tula",Azteca Internacional HD
+http://190.61.101.11:7050/play/a076/index.m3u8?hls
 
-#EXTINF:-1 group-title="Tula",78 DISCOVERY W
+#EXTINF:-1 tvg-id="Univision.hn" group-title="Tula" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD
+http://186.148.196.100:8000/play/a01p
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Tula",79 TELEMUNDO
-http://45.5.117.187:8000/play/a077/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryWorld.sv" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Tula",Discovery World HD
+http://181.119.177.253:8000/play/a0cs/index.m3u8
 
-#EXTINF:-1 group-title="Tula",80 LIFETIME
+#EXTINF:-1 tvg-id="Lifetime.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Tula", Lifetime SD
+http://186.33.1.71:8000/play/a0gb/index.m3u8
